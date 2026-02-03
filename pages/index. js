@@ -1,0 +1,33 @@
+import Head from "next/head";
+
+export default function Home() {
+  return (
+    <>
+      <Head>
+        <title>Jual Rumah & Ruko Surabaya, Sidoarjo, Gresik | Boy Erwan Raywhite</title>
+        <meta
+          name="description"
+          content="Boy Erwan Raywhite melayani jual beli rumah dan ruko area Surabaya, Sidoarjo, dan Gresik. Hubungi langsung via WhatsApp."
+        />
+      </Head>
+
+      <main style={{ padding: 24, fontFamily: "Arial" }}>
+        <h1>Boy Erwan Raywhite</h1>
+        <p>Jual Rumah & Ruko Area Surabaya, Sidoarjo, Gresik</p>
+
+        <div style={{ border: "1px solid #ddd", padding: 16, marginTop: 20 }}>
+          <h2>Rumah Siap Huni Kenjeran Surabaya</h2>
+          <p>Harga: Rp 2.500.000.000</p>
+          <p>Lokasi: Kenjeran, Surabaya</p>
+          <a
+            href="https://wa.me/62895352554799"
+            target="_blank"
+            style={{ color: "green", fontWeight: "bold" }}
+          >
+            Hubungi via WhatsApp
+          </a>
+        </div>
+      </main>
+    </>
+  );
+}
